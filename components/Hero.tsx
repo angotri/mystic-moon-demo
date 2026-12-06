@@ -88,7 +88,7 @@ export function Hero() {
           </div>
 
           <p className="animate-fade-in-delay-3 mt-8 text-xs tracking-wide text-muted sm:text-sm">
-            500+ readings • Hand-poured candles • Free delivery over ₹999
+            Hand-poured candles • Crystal bracelets • Free delivery over ₹999
           </p>
         </div>
 

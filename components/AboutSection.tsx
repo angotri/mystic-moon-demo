@@ -100,6 +100,10 @@ export function AboutSection() {
               </p>
             </div>
 
+            <p className="mt-3 text-xs tracking-wide text-muted/75">
+              Demo content
+            </p>
+
             <div className="mt-6 flex flex-wrap items-center justify-center gap-2.5 md:justify-start">
               {badges.map((badge) => (
                 <span
